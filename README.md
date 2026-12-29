@@ -4,6 +4,12 @@ Which product should the Buying team check first? Customer reports say "late par
 
 ![Seven products ranked by number of reports and by urgency](media/two-orders.jpg)
 
+**[Try it in your browser](https://natsubranchi.github.io/ecommerce-buying-analysis/demo/)**. Add a report and watch the order change.
+
+## Why it is useful
+
+A product manager gets a clear order of checks, and each problem reaches the team that can solve it: quality, buying, logistics or the warehouse.
+
 **Rules first, count second.** Every report falls into one of four levels: someone could get hurt, the product fails, the page promised something else, it was the parcel. A late delivery never makes a product more urgent.
 
 ## Run it
@@ -11,10 +17,10 @@ Which product should the Buying team check first? Customer reports say "late par
 Node 22.18 or later runs the TypeScript directly. Nothing to install.
 
 ```sh
-node --test engine.test.ts
+node --test
 ```
 
-Expected: 12 tests, 12 pass.
+Expected: 13 tests, 13 pass. The last one checks that the web page and the tested code give the same answer.
 
 ## Files
 
@@ -23,6 +29,7 @@ Expected: 12 tests, 12 pass.
 | `engine.ts` | The rules (R1–R9) and the functions that count, rank and explain |
 | `data.ts` | An invented homeware shop: products, reasons and 34 reports, one incomplete on purpose |
 | `engine.test.ts` | 12 tests that hold the rules in place |
+| `demo/` | The page you can try, in English and Italian |
 
 ## What it leaves to a person
 
@@ -31,3 +38,5 @@ Expected: 12 tests, 12 pass.
 - **Reasons arrive already filled in.** It does not read free text.
 
 All products, orders and reports are invented. I set the rules, worked out the method with ChatGPT and built it with Claude Code.
+
+Code: [MIT](LICENSE). Fonts: SIL Open Font License, with their licences in `demo/fonts`.
