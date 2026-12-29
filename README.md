@@ -39,4 +39,4 @@ Expected: 13 tests, 13 pass. The last one checks that the web page and the teste
 
 All products, orders and reports are invented. I set the rules, worked out the method with ChatGPT and built it with Claude Code.
 
-Code: [MIT](LICENSE). Fonts: SIL Open Font License, with their licences in `demo/fonts`.
+Code: [MIT](LICENSE). Pictures, texts and fonts have different terms: see [ASSETS.md](ASSETS.md).
